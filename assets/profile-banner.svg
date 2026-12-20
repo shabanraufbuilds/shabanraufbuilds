@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Shaban Rauf — AI Automation Developer</title>
+  <desc id="desc">A dark graphite banner with gold circuit paths and the specialties automation, AI agents, and web development.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#090c11"/>
+      <stop offset="0.58" stop-color="#15191f"/>
+      <stop offset="1" stop-color="#090c11"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#b88636"/>
+      <stop offset="0.5" stop-color="#f2d18a"/>
+      <stop offset="1" stop-color="#c49a52"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="78%" cy="50%" r="55%">
+      <stop offset="0" stop-color="#d6a94f" stop-opacity=".15"/>
+      <stop offset="1" stop-color="#d6a94f" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="300" rx="22" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="22" fill="url(#glow)"/>
+  <path d="M0 251 H1200" stroke="#d1aa62" stroke-opacity=".16"/>
+  <path d="M0 24 H1200" stroke="#d1aa62" stroke-opacity=".10"/>
+  <g fill="none" stroke="url(#gold)" stroke-width="2" opacity=".74">
+    <path d="M744 52 H850 Q872 52 872 74 V92 H976"/>
+    <path d="M790 145 H910 Q932 145 932 123 V105 H1096"/>
+    <path d="M826 214 H888 Q910 214 910 192 V174 H1034"/>
+    <path d="M1000 52 V72 Q1000 92 1020 92 H1160"/>
+    <path d="M1110 174 H1162 Q1180 174 1180 192 V230"/>
+  </g>
+  <g fill="#e6c27a">
+    <circle cx="850" cy="52" r="4"/><circle cx="976" cy="92" r="4"/>
+    <circle cx="910" cy="145" r="4"/><circle cx="1096" cy="105" r="4"/>
+    <circle cx="888" cy="214" r="4"/><circle cx="1034" cy="174" r="4"/>
+    <circle cx="1000" cy="52" r="4"/><circle cx="1160" cy="92" r="4"/>
+    <circle cx="1162" cy="174" r="4"/>
+  </g>
+  <g transform="translate(925 48)" fill="none" stroke="#e5c27a" stroke-opacity=".5">
+    <rect x="0" y="0" width="196" height="196" rx="18"/>
+    <rect x="23" y="23" width="150" height="150" rx="14" stroke-opacity=".32"/>
+    <path d="M98 46 V74 M98 122 V150 M46 98 H74 M122 98 H150" stroke-width="2"/>
+    <circle cx="98" cy="98" r="24" stroke-width="2"/>
+    <circle cx="98" cy="98" r="7" fill="#e5c27a" stroke="none"/>
+  </g>
+  <g font-family="Inter, Segoe UI, Arial, sans-serif">
+    <text x="76" y="82" fill="#d9b66e" font-size="15" font-weight="700" letter-spacing="4">BUILDING PRACTICAL DIGITAL SYSTEMS</text>
+    <text x="72" y="153" fill="#f7f4ed" font-size="58" font-weight="750" letter-spacing="-1.5">Shaban Rauf</text>
+    <text x="76" y="194" fill="#d8dce2" font-size="23" font-weight="500">AI Automation Developer</text>
+    <g fill="#e7c77f" font-size="14" font-weight="650" letter-spacing="1.7">
+      <text x="76" y="244">N8N  /  MAKE.COM</text>
+      <circle cx="270" cy="239" r="3" fill="#ba9149"/>
+      <text x="290" y="244">AI AGENTS</text>
+      <circle cx="415" cy="239" r="3" fill="#ba9149"/>
+      <text x="435" y="244">WEB DEVELOPMENT</text>
+    </g>
+  </g>
+</svg>
