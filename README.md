@@ -19,8 +19,8 @@ I mainly use **n8n** and **Make.com** for automation, along with AI integrations
 | Area | Tools and focus |
 |---|---|
 | **Automation** | n8n, Make.com, workflow design, APIs, webhooks |
-| **AI** | Gemini, AI agents, lead qualification, classification, research workflows |
-| **Backend & data** | Supabase, database-driven workflows |
+| **AI** | Gemini, OpenAI, Claude, Grok, Perpexility, AI agents, lead qualification, classification, research workflows |
+| **Backend & data** | Supabase, Custom database-driven workflows |
 | **Voice AI** | Vapi.ai |
 | **Web** | Modern, responsive website development |
 
