@@ -85,6 +85,10 @@ September 9, 2026
 - **LinkedIn:** [Muhammad Shaban Rauf](https://linkedin.com/in/muhammad-shaban-rauf-973a6742b/)
 - **Email:** [srauflegacy@gmail.com](mailto:srauflegacy@gmail.com)
 
+## Repository standards
+
+This profile repository includes [project case studies](projects/), a [contribution guide](CONTRIBUTING.md), and a [security policy](SECURITY.md). The [automated link check](.github/workflows/profile-link-check.yml) helps keep the profile and project documentation usable.
+
 ---
 
 <p align="center">
