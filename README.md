@@ -96,5 +96,5 @@ This profile repository includes [project case studies](projects/), a [contribut
 </p>
 
 <p align="center">
-  <a href="https://github.com/shabanraufbuilds/shabangit11/actions/workflows/profile-link-check.yml"><img src="https://github.com/shabanraufbuilds/shabangit11/actions/workflows/profile-link-check.yml/badge.svg" alt="Profile link check workflow"></a>
+  <a href="https://github.com/shabanraufbuilds/shabanraufbuilds/actions/workflows/profile-link-check.yml"><img src="https://github.com/shabanraufbuilds/shabanraufbuilds/actions/workflows/profile-link-check.yml/badge.svg" alt="Profile link check workflow"></a>
 </p>
