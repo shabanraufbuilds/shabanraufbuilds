@@ -1,6 +1,6 @@
 # ORBIT AI — Client Growth Manager
 
-ORBIT AI is an n8n-powered workflow that connects business inquiries, AI processing, calendar availability checks, and record management.
+ORBIT AI is an n8n workflow for handling business inquiries. It connects Gemini processing, calendar availability checks, Gmail drafts, and Supabase records.
 
 ## Workflow architecture
 
@@ -17,20 +17,20 @@ flowchart LR
     H --> G
 ```
 
-## Workflow
+## How it works
 
 1. Receive a business inquiry.
-2. Use Gemini to turn unstructured information into structured data.
-3. Prepare a Gmail draft for a person to review.
+2. Use Gemini to turn the unstructured information into structured data.
+3. Create a Gmail draft for a person to review.
 4. Check calendar availability.
-5. Record workflow activity in Supabase.
+5. Save workflow activity in Supabase.
 
 ## Reliability and control
 
-- Gmail messages are drafted for human review rather than automatically sent.
-- Correlation IDs help trace a request across workflow steps.
+- Gmail messages are saved as drafts for human review. The workflow does not send them automatically.
+- Correlation IDs make it easier to trace a request through the workflow.
 - A deterministic fallback path handles AI-processing failures.
-- Workflow activity is recorded for later inspection.
+- Workflow activity is saved for later review.
 
 ## Technology
 

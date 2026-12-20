@@ -1,25 +1,25 @@
 # Contributing
 
-Thanks for taking an interest in this repository.
+Thanks for taking the time to contribute.
 
-This repository contains my GitHub profile content, project case studies, and small documentation workflows. Contributions that improve clarity, accessibility, correctness, or maintainability are welcome.
+This repository holds my GitHub profile, project write-ups, and a few documentation workflows. Changes that make the content clearer, more accurate, accessible, or easier to maintain are welcome.
 
-## Before opening a change
+## Before you open a pull request
 
-- Keep descriptions factual and easy to verify.
-- Do not add credentials, API keys, personal customer data, or private screenshots.
-- Do not add claims about production usage, client results, or performance unless they can be substantiated.
-- Keep Markdown links and relative file paths working.
-- Prefer small, focused pull requests.
+- Keep descriptions factual and easy to check.
+- Do not add passwords, API keys, customer information, or private screenshots.
+- Do not claim production use, client results, or performance figures unless there is evidence for them.
+- Check that Markdown links and file paths still work.
+- Keep changes focused.
 
 ## Pull request checklist
 
-- [ ] The change has a clear purpose.
-- [ ] Markdown renders correctly.
-- [ ] Links and image paths are valid.
-- [ ] No secrets or private data are included.
-- [ ] Project descriptions remain accurate.
+- [ ] The purpose of the change is clear.
+- [ ] Markdown displays correctly.
+- [ ] Links and image paths work.
+- [ ] No secrets or private information have been added.
+- [ ] Project descriptions are still accurate.
 
-## Reporting a problem
+## Report a problem
 
-Use the issue templates in the repository, or contact me through the email listed on my GitHub profile.
+Use one of the issue templates in this repository, or email me using the address on my GitHub profile.

@@ -1,6 +1,6 @@
 # AI Appointment Booking
 
-An appointment-booking workflow designed to check real calendar availability and manage booking requests before confirming a slot.
+This workflow checks calendar availability and manages booking requests before a time is confirmed.
 
 ## Booking flow
 
@@ -18,16 +18,16 @@ flowchart TD
 ## Booking steps
 
 1. Receive an appointment request.
-2. Check calendar availability.
-3. Work with 30-minute appointment slots.
-4. Hold the request in an awaiting-confirmation state.
-5. Confirm only after the required checks are complete.
+2. Check the calendar for an available time.
+3. Use 30-minute appointment slots.
+4. Set the request to awaiting confirmation.
+5. Confirm the booking after the required checks are complete.
 
 ## Key considerations
 
-- Calendar availability is checked before a slot is offered.
-- The workflow is designed to avoid double bookings.
-- The configured timezone for the workflow is Asia/Karachi.
+- Check calendar availability before offering a time.
+- The workflow is designed to prevent double bookings.
+- The workflow timezone is Asia/Karachi.
 
 ## Technology
 
