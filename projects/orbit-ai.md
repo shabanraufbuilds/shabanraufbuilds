@@ -2,6 +2,21 @@
 
 ORBIT AI is an n8n-powered workflow that connects business inquiries, AI processing, calendar availability checks, and record management.
 
+## Workflow architecture
+
+```mermaid
+flowchart LR
+    A[Business inquiry] --> B[n8n intake]
+    B --> C[Gemini: structure the request]
+    C --> D[Gmail draft for review]
+    C --> E[Calendar availability check]
+    B --> F[Correlation ID]
+    D --> G[Supabase activity log]
+    E --> G
+    C -. failure .-> H[Deterministic fallback]
+    H --> G
+```
+
 ## Workflow
 
 1. Receive a business inquiry.
