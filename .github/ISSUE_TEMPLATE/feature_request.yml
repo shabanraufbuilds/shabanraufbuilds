@@ -1,0 +1,22 @@
+name: Improvement idea
+description: Suggest a useful improvement to the profile or project documentation.
+title: "[Idea]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: "Suggestions should improve clarity, usefulness, accessibility, or maintainability."
+  - type: textarea
+    id: problem
+    attributes:
+      label: What could be improved?
+      description: Describe the problem or opportunity.
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: What would you change?
+      description: Describe a practical suggestion.
+    validations:
+      required: false
