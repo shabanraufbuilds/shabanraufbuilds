@@ -4,6 +4,19 @@ An appointment-booking workflow designed to check real calendar availability and
 
 ## Booking flow
 
+```mermaid
+flowchart TD
+    A[Appointment request] --> B[Check calendar availability]
+    B --> C{30-minute slot available?}
+    C -- No --> D[Offer another available time]
+    C -- Yes --> E[Awaiting confirmation]
+    E --> F{Confirmation received?}
+    F -- No --> G[Keep request pending]
+    F -- Yes --> H[Confirm booking and update calendar]
+```
+
+## Booking steps
+
 1. Receive an appointment request.
 2. Check calendar availability.
 3. Work with 30-minute appointment slots.
