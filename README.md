@@ -10,9 +10,9 @@
 <h1 align="center">Hey, I'm Shaban Rauf 👋</h1>
 <h3 align="center">AI Automation Developer · n8n · Make.com · AI Agents · Web Development</h3>
 
-I build practical automations that help businesses spend less time on repetitive work — from handling customer inquiries and qualifying leads to scheduling appointments and keeping records organized.
+I build automations for everyday business tasks. My work includes handling customer inquiries, qualifying leads, scheduling appointments, and keeping records organised.
 
-Most of my automation work is built with **n8n** and **Make.com**, alongside AI integrations and clean, user-friendly websites.
+I mainly use **n8n** and **Make.com** for automation, along with AI integrations. I also build clean, easy-to-use websites.
 
 ## What I work with
 
@@ -28,32 +28,32 @@ Most of my automation work is built with **n8n** and **Make.com**, alongside AI 
 
 ### [Arrevoxa — Accounts Receivable Workspace](https://arrevoxa.hatchable.site)
 
-A workspace for small and growing businesses to manage invoices and customer information in one place. Arrevoxa brings together AI-assisted payment reminder drafts, customer reply classification, payment tracking, and payment-promise tracking. Follow-up messages remain subject to human approval.
+Arrevoxa is a workspace for small and growing businesses to keep customer and invoice records together. It brings together AI-assisted payment reminder drafts, customer reply classification, payment tracking, and payment-promise tracking. A person reviews follow-up messages before they are sent.
 
-**My focus:** Product development, subscription billing integration, workflow design, data handling, and customer-facing experience.
+**My focus:** Product development, subscription billing integration, workflow design, data handling, and the customer-facing experience.
 
 [Project overview →](projects/arrevoxa.md)
 
 ### ORBIT AI — Client Growth Manager
 
-An n8n-powered workflow that brings business inquiries, AI processing, calendar checks, and record management into one connected process.
+An n8n workflow that connects business inquiries with AI processing, calendar availability checks, and record management.
 
 - Uses Gemini to turn unstructured inquiries into structured information.
-- Prepares Gmail drafts for human review instead of automatically sending them.
+- Creates Gmail drafts for a person to review instead of sending messages automatically.
 - Checks calendar availability and records workflow activity in Supabase.
-- Uses correlation IDs for tracking and a fallback path for AI failures.
+- Uses correlation IDs to trace requests and a fallback path for AI failures.
 
 [Project overview →](projects/orbit-ai.md)
 
 ### AI Lead Qualification
 
-Connects Gmail, Gemini, and Supabase to process incoming leads, apply AI-assisted scoring, and highlight high-priority prospects.
+Uses Gmail, Gemini, and Supabase to process incoming leads, score them with AI assistance, and highlight high-priority prospects.
 
 [Project overview →](projects/lead-qualification.md)
 
 ### AI Appointment Booking
 
-An appointment-booking workflow that checks calendar availability, works with 30-minute slots, and uses an awaiting-confirmation stage to manage booking requests.
+Checks calendar availability, works with 30-minute slots, and keeps booking requests in an awaiting-confirmation stage.
 
 [Project overview →](projects/appointment-booking.md)
 
@@ -87,12 +87,12 @@ September 9, 2026
 
 ## Repository standards
 
-This profile repository includes [project case studies](projects/), a [contribution guide](CONTRIBUTING.md), and a [security policy](SECURITY.md). The [automated link check](.github/workflows/profile-link-check.yml) helps keep the profile and project documentation usable.
+This repository contains [project case studies](projects/), a [contribution guide](CONTRIBUTING.md), and a [security policy](SECURITY.md). The [automated link check](.github/workflows/profile-link-check.yml) checks links in the profile and project documents.
 
 ---
 
 <p align="center">
-  <sub>Building useful automations and digital products that solve real business problems.</sub>
+  <sub>I build automations and digital products for real business tasks.</sub>
 </p>
 
 <p align="center">
