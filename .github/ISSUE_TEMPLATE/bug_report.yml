@@ -1,0 +1,23 @@
+name: Documentation or profile issue
+description: Report a broken link, incorrect detail, or profile rendering problem.
+title: "[Issue]: "
+labels: ["documentation"]
+body:
+  - type: markdown
+    attributes:
+      value: "Thanks for helping improve this profile repository. Do not include passwords, API keys, or private data."
+  - type: textarea
+    id: issue
+    attributes:
+      label: What is wrong?
+      description: Describe the issue and where you noticed it.
+      placeholder: A link in the project overview does not open.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+      placeholder: Describe the expected behavior.
+    validations:
+      required: false
