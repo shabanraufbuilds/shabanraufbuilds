@@ -1,4 +1,4 @@
-# Hey, I'm Shaban Rauf 👋
+# Hey, I'm Shaban Rauf 
 
 ### AI Automation Developer | n8n & Make.com | AI Agents | Web Development
 
@@ -9,8 +9,8 @@ Most of my automation work is built with **n8n** and **Make.com**, alongside AI 
 ## What I work with
 
 -  **Automation:** n8n, Make.com, workflow design, API integrations, webhooks
--  **AI:** Gemini, AI agents, lead qualification, classification, research workflows
--  **Backend & data:** Supabase, databases, data-driven workflows
+-  **AI:** Gemini, OpenAI, Claude, Grok, perplexity, AI agents, lead qualification, classification, research workflows
+-  **Backend & data:** Supabase, Custom databases, data-driven workflows
 -  **Voice AI:** Vapi.ai
 -  **Web:** modern, responsive website development
 
