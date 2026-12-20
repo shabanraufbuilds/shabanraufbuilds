@@ -1,6 +1,14 @@
-# Hey, I'm Shaban Rauf 
+![Shaban Rauf — AI Automation Developer](assets/profile-banner.svg)
 
-### AI Automation Developer | n8n & Make.com | AI Agents | Web Development
+<p align="center">
+  <a href="https://github.com/shabangit11"><img src="https://img.shields.io/badge/GitHub-shabangit11-181717?style=flat-square&logo=github" alt="GitHub"></a>
+  <a href="https://shabanrauf.lovable.app"><img src="https://img.shields.io/badge/Portfolio-Visit-9B7A3A?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://linkedin.com/in/muhammad-shaban-rauf-973a6742b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin" alt="LinkedIn"></a>
+  <a href="mailto:srauflegacy@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
+
+<h1 align="center">Hey, I'm Shaban Rauf 👋</h1>
+<h3 align="center">AI Automation Developer · n8n · Make.com · AI Agents · Web Development</h3>
 
 I help businesses spend less time on repetitive work by building practical automations for customer responses, lead management, appointment scheduling, and organizing business records.
 
@@ -8,11 +16,13 @@ Most of my automation work is built with **n8n** and **Make.com**, alongside AI 
 
 ## What I work with
 
--  **Automation:** n8n, Make.com, workflow design, API integrations, webhooks
--  **AI:** Gemini, OpenAI, Claude, Grok, perplexity, AI agents, lead qualification, classification, research workflows
--  **Backend & data:** Supabase, Custom databases, data-driven workflows
--  **Voice AI:** Vapi.ai
--  **Web:** modern, responsive website development
+| Area | Tools and focus |
+|---|---|
+| **Automation** | n8n, Make.com, workflow design, APIs, webhooks |
+| **AI** | Gemini, AI agents, lead qualification, classification, research workflows |
+| **Backend & data** | Supabase, database-driven workflows |
+| **Voice AI** | Vapi.ai |
+| **Web** | Modern, responsive website development |
 
 ## Selected projects
 
@@ -20,7 +30,9 @@ Most of my automation work is built with **n8n** and **Make.com**, alongside AI 
 
 A workspace for small and growing businesses to manage invoices and customer information in one place. Arrevoxa brings together AI-assisted payment reminder drafts, customer reply classification, payment tracking, and payment-promise tracking. Follow-up messages remain subject to human approval.
 
-**My work:** Product development, subscription billing integration, workflow design, and customer-facing experience.
+**My focus:** Product development, subscription billing integration, workflow design, data handling, and customer-facing experience.
+
+[Project overview →](projects/arrevoxa.md)
 
 ### ORBIT AI — Client Growth Manager
 
@@ -31,13 +43,19 @@ An n8n-powered workflow that brings business inquiries, AI processing, calendar 
 - Checks calendar availability and records workflow activity in Supabase.
 - Uses correlation IDs for tracking and a fallback path for AI failures.
 
+[Project overview →](projects/orbit-ai.md)
+
 ### AI Lead Qualification
 
 Connects Gmail, Gemini, and Supabase to process incoming leads, apply AI-assisted scoring, and highlight high-priority prospects.
 
+[Project overview →](projects/lead-qualification.md)
+
 ### AI Appointment Booking
 
 An appointment-booking workflow that checks calendar availability, works with 30-minute slots, and uses an awaiting-confirmation stage to manage booking requests.
+
+[Project overview →](projects/appointment-booking.md)
 
 ### More automation projects
 
@@ -61,12 +79,18 @@ An appointment-booking workflow that checks calendar availability, works with 30
 **n8n Academy — Integrations: APIs & Connected Workflows**  
 September 9, 2026
 
-## Connect with me
+## Let's connect
 
-- 🌐 **Portfolio:** [shabanrauf.lovable.app](https://shabanrauf.lovable.app)
-- 💼 **LinkedIn:** [Muhammad Shaban Rauf](https://linkedin.com/in/muhammad-shaban-rauf-973a6742b/)
-- 📩 **Email:** [srauflegacy@gmail.com](mailto:srauflegacy@gmail.com)
+- **Portfolio:** [shabanrauf.lovable.app](https://shabanrauf.lovable.app)
+- **LinkedIn:** [Muhammad Shaban Rauf](https://linkedin.com/in/muhammad-shaban-rauf-973a6742b/)
+- **Email:** [srauflegacy@gmail.com](mailto:srauflegacy@gmail.com)
 
 ---
 
-I enjoy building useful automations and digital products that solve real business problems.
+<p align="center">
+  <sub>Building useful automations and digital products that solve real business problems.</sub>
+</p>
+
+<p align="center">
+  <a href="https://github.com/shabangit11/shabangit11/actions/workflows/profile-link-check.yml"><img src="https://github.com/shabangit11/shabangit11/actions/workflows/profile-link-check.yml/badge.svg" alt="Profile link check workflow"></a>
+</p>
