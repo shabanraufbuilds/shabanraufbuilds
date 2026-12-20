@@ -1,6 +1,6 @@
 # AI Lead Qualification
 
-This workflow connects Gmail, Gemini, and Supabase to organize incoming leads and help identify which prospects need attention first.
+This workflow uses Gmail, Gemini, and Supabase to organise incoming leads and help decide which prospects need attention first.
 
 ## Workflow architecture
 
@@ -14,17 +14,17 @@ flowchart LR
     F --> G[Review priority prospects]
 ```
 
-## Workflow
+## How it works
 
-1. Read an incoming lead from Gmail.
-2. Extract relevant business and contact details.
-3. Use Gemini to evaluate the lead against qualification criteria.
-4. Assign a qualification score and priority.
-5. Store the structured lead record in Supabase.
+1. Read a new lead email in Gmail.
+2. Extract the relevant business and contact details.
+3. Use Gemini to assess the lead against the qualification criteria.
+4. Give the lead a score and priority.
+5. Save the structured lead record in Supabase.
 
 ## Example output
 
-A lead can be assigned a score and a priority label such as **HOT**, making it easier to review the strongest opportunities first.
+A lead can receive a score and a label such as **HOT**. This makes the higher-priority prospects easier to find and review.
 
 ## Technology
 
