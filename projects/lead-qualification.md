@@ -2,6 +2,18 @@
 
 This workflow connects Gmail, Gemini, and Supabase to organize incoming leads and help identify which prospects need attention first.
 
+## Workflow architecture
+
+```mermaid
+flowchart LR
+    A[New lead email] --> B[Gmail intake]
+    B --> C[Extract lead details]
+    C --> D[Gemini qualification]
+    D --> E[Score and priority]
+    E --> F[Supabase lead record]
+    F --> G[Review priority prospects]
+```
+
 ## Workflow
 
 1. Read an incoming lead from Gmail.
