@@ -12,13 +12,13 @@ I build practical automations and AI-powered workflows that help businesses redu
 
 ## Featured work
 
-### [Arrevoxa — Accounts Receivable Workspace](https://arrevoxa.hatchable.site)
-An evolving SaaS project for small and growing businesses to manage receivables in one workspace. Its planned workflow includes AI-assisted payment reminder drafts, customer-reply classification, payment and promise tracking, and human approval before follow-up.
+### [Arrevoxa — Accounts Receivable Workspace](https://paypilot-ai-7ay5.hatchable.site)
+An accounts receivable workspace for small and growing businesses. It brings invoice and customer tracking together with AI-assisted payment reminder drafts, customer-reply classification, payment and promise tracking, and human approval before follow-up.
 
 **Focus:** SaaS product development, subscription billing integration, workflow design, and customer-facing product experience.
 
 ### ORBIT AI — Client Growth Manager
-An n8n automation concept that brings business intake, AI-assisted processing, calendar availability checks, and record keeping into one workflow.
+An n8n automation that brings business intake, AI-assisted processing, calendar availability checks, and record keeping into one workflow.
 
 - Uses Gemini for structured AI processing.
 - Creates Gmail drafts for human review rather than sending messages automatically.
@@ -26,18 +26,16 @@ An n8n automation concept that brings business intake, AI-assisted processing, c
 - Includes correlation IDs and a deterministic fallback for AI failures.
 
 ### AI Lead Qualification
-A demonstration workflow connecting Gmail, Gemini, and Supabase to evaluate incoming leads, assign qualification scores, and organize prospects by priority.
+A workflow connecting Gmail, Gemini, and Supabase to evaluate incoming leads, assign qualification scores, and organize prospects by priority.
 
 ### AI Appointment Booking
-A booking workflow concept designed around calendar availability, a 30-minute appointment duration, and an awaiting-confirmation stage.
+An appointment booking workflow designed around calendar availability, a 30-minute appointment duration, and an awaiting-confirmation stage.
 
-### Other workflow experiments
+### Additional automation projects
 - Automated Gmail replies and draft preparation
 - AI sales and lead qualification
 - AI research workflows
 - AI tutor workflow
-
-These are portfolio projects and workflow experiments; descriptions reflect their intended behavior and do not imply client deployment.
 
 ## What I can build
 
