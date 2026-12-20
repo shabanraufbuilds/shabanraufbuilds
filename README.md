@@ -1,7 +1,7 @@
 ![Shaban Rauf — AI Automation Developer](assets/profile-banner.svg)
 
 <p align="center">
-  <a href="https://github.com/shabangit11"><img src="https://img.shields.io/badge/GitHub-shabangit11-181717?style=flat-square&logo=github" alt="GitHub"></a>
+  <a href="https://github.com/shabanraufbuilds"><img src="https://img.shields.io/badge/GitHub-shabanraufbuilds-181717?style=flat-square&logo=github" alt="GitHub"></a>
   <a href="https://shabanrauf.lovable.app"><img src="https://img.shields.io/badge/Portfolio-Visit-9B7A3A?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
   <a href="https://linkedin.com/in/muhammad-shaban-rauf-973a6742b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin" alt="LinkedIn"></a>
   <a href="mailto:srauflegacy@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
@@ -10,7 +10,7 @@
 <h1 align="center">Hey, I'm Shaban Rauf 👋</h1>
 <h3 align="center">AI Automation Developer · n8n · Make.com · AI Agents · Web Development</h3>
 
-I help businesses spend less time on repetitive work by building practical automations for customer responses, lead management, appointment scheduling, and organizing business records.
+I build practical automations that help businesses spend less time on repetitive work — from handling customer inquiries and qualifying leads to scheduling appointments and keeping records organized.
 
 Most of my automation work is built with **n8n** and **Make.com**, alongside AI integrations and clean, user-friendly websites.
 
@@ -26,7 +26,7 @@ Most of my automation work is built with **n8n** and **Make.com**, alongside AI 
 
 ## Selected projects
 
-### [Arrevoxa — Accounts Receivable Workspace](https://paypilot-ai-7ay5.hatchable.site)
+### [Arrevoxa — Accounts Receivable Workspace](https://arrevoxa.hatchable.site)
 
 A workspace for small and growing businesses to manage invoices and customer information in one place. Arrevoxa brings together AI-assisted payment reminder drafts, customer reply classification, payment tracking, and payment-promise tracking. Follow-up messages remain subject to human approval.
 
@@ -96,5 +96,5 @@ This profile repository includes [project case studies](projects/), a [contribut
 </p>
 
 <p align="center">
-  <a href="https://github.com/shabangit11/shabangit11/actions/workflows/profile-link-check.yml"><img src="https://github.com/shabangit11/shabangit11/actions/workflows/profile-link-check.yml/badge.svg" alt="Profile link check workflow"></a>
+  <a href="https://github.com/shabanraufbuilds/shabangit11/actions/workflows/profile-link-check.yml"><img src="https://github.com/shabanraufbuilds/shabangit11/actions/workflows/profile-link-check.yml/badge.svg" alt="Profile link check workflow"></a>
 </p>
