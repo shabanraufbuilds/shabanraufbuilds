@@ -1,63 +1,72 @@
-# Hi, I'm Shaban Rauf 👋
+# Hey, I'm Shaban Rauf 👋
 
 ### AI Automation Developer | n8n & Make.com | AI Agents | Web Development
 
-I build practical automations and AI-powered workflows that help businesses reduce repetitive work, organize operations, and respond to customers more efficiently. I also create modern, responsive websites with a focus on clear design and useful user experiences.
+I help businesses spend less time on repetitive work by building practical automations for customer responses, lead management, appointment scheduling, and organizing business records.
+
+Most of my automation work is built with **n8n** and **Make.com**, alongside AI integrations and clean, user-friendly websites.
+
+## What I work with
 
 - 🔧 **Automation:** n8n, Make.com, workflow design, API integrations, webhooks
 - 🤖 **AI:** Gemini, AI agents, lead qualification, classification, research workflows
-- 🗄️ **Backend & data:** Supabase, database-backed workflows
-- 📞 **Voice:** Vapi.ai
-- 🌐 **Web:** responsive website development
+- 🗃️ **Backend & data:** Supabase, databases, data-driven workflows
+- 📞 **Voice AI:** Vapi.ai
+- 🌐 **Web:** modern, responsive website development
 
-## Featured work
+## Selected projects
 
 ### [Arrevoxa — Accounts Receivable Workspace](https://paypilot-ai-7ay5.hatchable.site)
-An accounts receivable workspace for small and growing businesses. It brings invoice and customer tracking together with AI-assisted payment reminder drafts, customer-reply classification, payment and promise tracking, and human approval before follow-up.
 
-**Focus:** SaaS product development, subscription billing integration, workflow design, and customer-facing product experience.
+A workspace for small and growing businesses to manage invoices and customer information in one place. Arrevoxa brings together AI-assisted payment reminder drafts, customer reply classification, payment tracking, and payment-promise tracking. Follow-up messages remain subject to human approval.
+
+**My work:** Product development, subscription billing integration, workflow design, and customer-facing experience.
 
 ### ORBIT AI — Client Growth Manager
-An n8n automation that brings business intake, AI-assisted processing, calendar availability checks, and record keeping into one workflow.
 
-- Uses Gemini for structured AI processing.
-- Creates Gmail drafts for human review rather than sending messages automatically.
-- Checks calendar availability and logs workflow activity in Supabase.
-- Includes correlation IDs and a deterministic fallback for AI failures.
+An n8n-powered workflow that brings business inquiries, AI processing, calendar checks, and record management into one connected process.
+
+- Uses Gemini to turn unstructured inquiries into structured information.
+- Prepares Gmail drafts for human review instead of automatically sending them.
+- Checks calendar availability and records workflow activity in Supabase.
+- Uses correlation IDs for tracking and a fallback path for AI failures.
 
 ### AI Lead Qualification
-A workflow connecting Gmail, Gemini, and Supabase to evaluate incoming leads, assign qualification scores, and organize prospects by priority.
+
+Connects Gmail, Gemini, and Supabase to process incoming leads, apply AI-assisted scoring, and highlight high-priority prospects.
 
 ### AI Appointment Booking
-An appointment booking workflow designed around calendar availability, a 30-minute appointment duration, and an awaiting-confirmation stage.
 
-### Additional automation projects
+An appointment-booking workflow that checks calendar availability, works with 30-minute slots, and uses an awaiting-confirmation stage to manage booking requests.
+
+### More automation projects
+
 - Automated Gmail replies and draft preparation
 - AI sales and lead qualification
-- AI research workflows
+- AI research workflow
 - AI tutor workflow
 
-## What I can build
+## How I can help
 
-- n8n and Make.com business process automations
+- Business process automation with n8n and Make.com
 - AI agents and AI-assisted workflows
 - Lead capture, qualification, and routing
-- Appointment booking and calendar workflows
-- Gmail and API integrations
-- Vapi.ai voice-agent workflows
-- Modern business websites
+- Appointment scheduling and calendar integrations
+- Gmail and third-party API integrations
+- Vapi.ai voice agents
+- Modern, responsive business websites
 
 ## Certificate
 
 **n8n Academy — Integrations: APIs & Connected Workflows**  
-Certificate earned: September 9, 2026
+September 9, 2026
 
-## Find me online
+## Connect with me
 
-- 🌐 Portfolio: [shabanrauf.lovable.app](https://shabanrauf.lovable.app)
-- 💼 LinkedIn: [Muhammad Shaban Rauf](https://linkedin.com/in/muhammad-shaban-rauf-973a6742b/)
-- 📬 Email: [srauflegacy@gmail.com](mailto:srauflegacy@gmail.com)
+- 🌐 **Portfolio:** [shabanrauf.lovable.app](https://shabanrauf.lovable.app)
+- 💼 **LinkedIn:** [Muhammad Shaban Rauf](https://linkedin.com/in/muhammad-shaban-rauf-973a6742b/)
+- 📩 **Email:** [srauflegacy@gmail.com](mailto:srauflegacy@gmail.com)
 
 ---
 
-*I’m interested in building useful products, thoughtful automations, and collaborations where technology solves a real business problem.*
+I enjoy building useful automations and digital products that solve real business problems.
