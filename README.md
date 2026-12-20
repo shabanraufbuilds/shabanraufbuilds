@@ -8,11 +8,11 @@ Most of my automation work is built with **n8n** and **Make.com**, alongside AI 
 
 ## What I work with
 
-- 🔧 **Automation:** n8n, Make.com, workflow design, API integrations, webhooks
-- 🤖 **AI:** Gemini, AI agents, lead qualification, classification, research workflows
-- 🗃️ **Backend & data:** Supabase, databases, data-driven workflows
-- 📞 **Voice AI:** Vapi.ai
-- 🌐 **Web:** modern, responsive website development
+-  **Automation:** n8n, Make.com, workflow design, API integrations, webhooks
+-  **AI:** Gemini, AI agents, lead qualification, classification, research workflows
+-  **Backend & data:** Supabase, databases, data-driven workflows
+-  **Voice AI:** Vapi.ai
+-  **Web:** modern, responsive website development
 
 ## Selected projects
 
